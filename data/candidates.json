@@ -1,0 +1,182 @@
+[
+  {
+    "id": "cand_01",
+    "name": "Ananya Iyer",
+    "headline": "Frontend Engineer at a fintech startup",
+    "location": "Hyderabad",
+    "yearsOfExperience": 4,
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js"
+    ],
+    "stage": "Interviewed",
+    "email": "ananya.iyer@example.com",
+    "phone": "+91 90000 10001"
+  },
+  {
+    "id": "cand_02",
+    "name": "Rahul Menon",
+    "headline": "Full-stack Engineer",
+    "location": "Bengaluru",
+    "yearsOfExperience": 5,
+    "skills": [
+      "React",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "stage": "Take-home",
+    "email": "rahul.menon@example.com",
+    "phone": "+91 90000 10002"
+  },
+  {
+    "id": "cand_03",
+    "name": "Sara Khan",
+    "headline": "Product Engineer",
+    "location": "Hyderabad",
+    "yearsOfExperience": 3,
+    "skills": [
+      "Vue",
+      "TypeScript",
+      "GraphQL"
+    ],
+    "stage": "Applied",
+    "email": "sara.khan@example.com",
+    "phone": "+91 90000 10003"
+  },
+  {
+    "id": "cand_04",
+    "name": "Vikram Rao",
+    "headline": "Senior Frontend Developer",
+    "location": "Pune",
+    "yearsOfExperience": 6,
+    "skills": [
+      "React",
+      "Redux",
+      "Jest"
+    ],
+    "stage": "Shortlisted",
+    "email": "vikram.rao@example.com",
+    "phone": "+91 90000 10004"
+  },
+  {
+    "id": "cand_05",
+    "name": "Meera Nair",
+    "headline": "UI Engineer",
+    "location": "Chennai",
+    "yearsOfExperience": 3,
+    "skills": [
+      "React",
+      "CSS",
+      "Accessibility"
+    ],
+    "stage": "Applied",
+    "email": "meera.nair@example.com",
+    "phone": "+91 90000 10005"
+  },
+  {
+    "id": "cand_06",
+    "name": "Arjun Das",
+    "headline": "Software Engineer",
+    "location": "Hyderabad",
+    "yearsOfExperience": 4,
+    "skills": [
+      "Angular",
+      "TypeScript",
+      "Java"
+    ],
+    "stage": "Interviewed",
+    "email": "arjun.das@example.com",
+    "phone": "+91 90000 10006"
+  },
+  {
+    "id": "cand_07",
+    "name": "Priya Sharma",
+    "headline": "Frontend Engineer",
+    "location": "Bengaluru",
+    "yearsOfExperience": 5,
+    "skills": [
+      "React",
+      "Next.js",
+      "Tailwind"
+    ],
+    "stage": "Take-home",
+    "email": "priya.sharma@example.com",
+    "phone": "+91 90000 10007"
+  },
+  {
+    "id": "cand_08",
+    "name": "Kiran Reddy",
+    "headline": "Full-stack Developer",
+    "location": "Hyderabad",
+    "yearsOfExperience": 3,
+    "skills": [
+      "React",
+      "Python",
+      "Django"
+    ],
+    "stage": "Applied",
+    "email": "kiran.reddy@example.com",
+    "phone": "+91 90000 10008"
+  },
+  {
+    "id": "cand_09",
+    "name": "Nikhil Joshi",
+    "headline": "Web Engineer",
+    "location": "Mumbai",
+    "yearsOfExperience": 4,
+    "skills": [
+      "Svelte",
+      "TypeScript",
+      "Node.js"
+    ],
+    "stage": "Applied",
+    "email": "nikhil.joshi@example.com",
+    "phone": "+91 90000 10009"
+  },
+  {
+    "id": "cand_10",
+    "name": "Divya Pillai",
+    "headline": "Frontend Lead",
+    "location": "Bengaluru",
+    "yearsOfExperience": 7,
+    "skills": [
+      "React",
+      "Design systems",
+      "Testing"
+    ],
+    "stage": "Interviewed",
+    "email": "divya.pillai@example.com",
+    "phone": "+91 90000 10010"
+  },
+  {
+    "id": "cand_11",
+    "name": "Farhan Ali",
+    "headline": "Product Engineer",
+    "location": "Hyderabad",
+    "yearsOfExperience": 4,
+    "skills": [
+      "React",
+      "tRPC",
+      "Prisma"
+    ],
+    "stage": "Shortlisted",
+    "email": "farhan.ali@example.com",
+    "phone": "+91 90000 10011"
+  },
+  {
+    "id": "cand_12",
+    "name": "Lakshmi Varma",
+    "headline": "Software Engineer",
+    "location": "Hyderabad",
+    "yearsOfExperience": 3,
+    "skills": [
+      "React",
+      "TypeScript",
+      "AWS"
+    ],
+    "stage": "Applied",
+    "email": "lakshmi.varma@example.com",
+    "phone": "+91 90000 10012"
+  }
+]
