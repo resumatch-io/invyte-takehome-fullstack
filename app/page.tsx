@@ -1,4 +1,5 @@
 import { listCandidates } from "@/lib/candidates";
+import { formatYears } from "@/lib/format";
 import { currentRecruiter } from "@/lib/session";
 
 /** The recruiter's board: every candidate for the role. Build the share flow from here. */
@@ -18,7 +19,7 @@ export default function BoardPage() {
               <strong>{candidate.name}</strong>
               <div className="muted">
                 {candidate.headline} · {candidate.location} ·{" "}
-                {candidate.yearsOfExperience} years
+                {formatYears(candidate.yearsOfExperience)}
               </div>
               <div className="muted">{candidate.email}</div>
             </div>
